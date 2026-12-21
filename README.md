@@ -18,6 +18,9 @@ A platform designed to help students explore scholarship opportunities.
 ### [IELTS PrepLab](https://vineshkumar553.github.io/IELTS-PrepLab/)
 A frontend IELTS preparation application built with JavaScript.
 
+### [ResumeCraft](https://github.com/vineshkumar553/Resume-Craft)
+A resume builder featuring multiple templates, live preview, and PDF export.
+
 ## 💻 Tech Stack
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
